@@ -77,3 +77,10 @@ pip install tabulate
 ```bash
 pytest
 ```
+
+## Пример работы тестов
+![alt text]({6596A443-2815-4AFE-9E90-E77A8D728ED2}.png)
+
+## Пример работы программы
+
+![alt text]({069E9488-CD93-4B70-9A16-4F02C6A10052}.png)
